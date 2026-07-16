@@ -24,7 +24,7 @@ export const UserSearch = () => {
                     </h1>
 
                     <button
-                        className="btn btn-dark"
+                        className={`btn ${darkMode ? "btn-light" : "btn-dark"}`}
                         onClick={() => setDarkMode(!darkMode)}
                     >
                         {darkMode ? "☀️ Light" : "🌙 Dark"}
