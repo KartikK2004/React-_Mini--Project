@@ -1,4 +1,5 @@
 import { UserSearch } from "./UserSearch";
+import "./App.css"
 
 
 const App = () => {
